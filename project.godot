@@ -8,27 +8,35 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="RAM."
 config/version="0.1.1"
 run/main_scene="res://scenes/splash.tscn"
-config/features=PackedStringArray("4.3", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=80
 boot_splash/bg_color=Color(0, 0, 0, 1)
-boot_splash/image="res://assets/sprites/title.png"
 boot_splash/use_filter=false
+boot_splash/image="res://assets/sprites/title.png"
 config/icon="res://portraits/ram.png"
 boot_splash/minimum_display_time=1000
 
 [autoload]
 
-Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+Dialogic="*uid://ds2q0uclmolvu"
 Global="*res://scenes/global.tscn"
 AudioController="*res://scenes/audio_controller.tscn"
 SfxController="*res://scenes/sfx_controller.tscn"
 CursorManager="*res://scenes/cursor_manager.tscn"
 Touch="*res://scenes/touch.tscn"
+
+[debug]
+
+gdscript/warnings/unused_signal=0
 
 [dialogic]
 
@@ -54,8 +62,9 @@ directories/dtl_directory={
 layout/style_list=["res://textbox_styles/portrait_textbox.tres", "res://textbox_styles/glitch_textbox.tres"]
 layout/default_style="res://textbox_styles/portrait_textbox.tres"
 layout/style_directory={
-"": "res://textbox_styles/textbox_portrait.tres",
-"textbox_portrait": "res://textbox_styles/textbox_portrait.tres"
+"": "res://textbox_styles/portrait_textbox.tres",
+"gltich_textbox": "res://textbox_styles/glitch_textbox.tres",
+"portrait_textbox": "res://textbox_styles/portrait_textbox.tres"
 }
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.04
@@ -102,10 +111,11 @@ text/input_action="confirm"
 
 [display]
 
-window/size/viewport_width=640
-window/size/viewport_height=360
+window/size/viewport_width=1920
+window/size/viewport_height=1080
 window/subwindows/embed_subwindows=false
 window/stretch/mode="canvas_items"
+window/stretch/scale=3.0
 window/vsync/vsync_mode=0
 
 [editor_plugins]

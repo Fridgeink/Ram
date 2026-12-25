@@ -9,6 +9,8 @@ var item: TreeItem = null
 
 
 func _ready() -> void:
+	if get_parent() is SubViewport:
+		return
 	hide()
 	%Character.resource_icon = load("res://addons/dialogic/Editor/Images/Resources/character.svg")
 	%Character.suggestions_func = get_character_suggestions
@@ -51,6 +53,9 @@ func open_existing(_item:TreeItem, info:Dictionary):
 
 	%Old.text = info.what
 	%New.text = info.forwhat
+
+	%MatchCase.button_pressed = info.case_sensitive
+	%WholeWords.button_pressed = info.whole_words
 
 func _on_type_item_selected(index:int) -> void:
 	match index:

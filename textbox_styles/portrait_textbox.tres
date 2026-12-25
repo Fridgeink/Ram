@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="DialogicStyle" load_steps=19 format=3 uid="uid://c1i4pd2ww0dj"]
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://c1i4pd2ww0dj"]
 
 [ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_uuh8o"]
-[ext_resource type="Script" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_8xlxv"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_8xlxv"]
 [ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_a4epx"]
 [ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="4_enljp"]
 [ext_resource type="PackedScene" uid="uid://bfx7kf4v5ksii" path="res://textbox_custom_layers/custom_textbox_with_portrait_.tscn" id="5_romjj"]
 [ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="6_rue5q"]
-[ext_resource type="PackedScene" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_2rsjx"]
+[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_2rsjx"]
 [ext_resource type="PackedScene" uid="uid://c65cq6546sb6k" path="res://textbox_custom_layers/SimpleTextInputBox/custom_simple_text_input_box.tscn" id="8_s5iry"]
 [ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="9_3hhqm"]
-[ext_resource type="Script" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_xnun8"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_xnun8"]
 
 [sub_resource type="Resource" id="Resource_k03su"]
 script = ExtResource("2_8xlxv")
@@ -24,12 +24,10 @@ overrides = {
 [sub_resource type="Resource" id="Resource_prnm5"]
 script = ExtResource("2_8xlxv")
 scene = ExtResource("3_a4epx")
-overrides = {}
 
 [sub_resource type="Resource" id="Resource_3aol5"]
 script = ExtResource("2_8xlxv")
 scene = ExtResource("4_enljp")
-overrides = {}
 
 [sub_resource type="Resource" id="Resource_a2468"]
 script = ExtResource("2_8xlxv")
@@ -48,7 +46,6 @@ overrides = {
 [sub_resource type="Resource" id="Resource_q6ibs"]
 script = ExtResource("2_8xlxv")
 scene = ExtResource("6_rue5q")
-overrides = {}
 
 [sub_resource type="Resource" id="Resource_g7jeg"]
 script = ExtResource("2_8xlxv")
@@ -65,12 +62,10 @@ overrides = {
 [sub_resource type="Resource" id="Resource_w6m1m"]
 script = ExtResource("2_8xlxv")
 scene = ExtResource("8_s5iry")
-overrides = {}
 
 [sub_resource type="Resource" id="Resource_80a80"]
 script = ExtResource("2_8xlxv")
 scene = ExtResource("9_3hhqm")
-overrides = {}
 
 [resource]
 script = ExtResource("10_xnun8")
@@ -86,6 +81,4 @@ layer_info = {
 "15": SubResource("Resource_w6m1m"),
 "16": SubResource("Resource_80a80")
 }
-base_overrides = {}
-layers = Array[ExtResource("2_8xlxv")]([])
-metadata/_latest_layer = "15"
+metadata/_latest_layer = "12"

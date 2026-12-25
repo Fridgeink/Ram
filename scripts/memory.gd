@@ -208,7 +208,7 @@ func build_deck() -> void:
 			) + offset
 
 func find_level_data() -> void:
-	var corrupt_data: int = rng.randi_range(1, 50)
+	var corrupt_data: int = rng.randi_range(1, 100)
 	if corrupt_data == 1:
 		Dialogic.start("fail")
 	else:

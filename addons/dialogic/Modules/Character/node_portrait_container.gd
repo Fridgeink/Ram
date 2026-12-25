@@ -49,6 +49,12 @@ enum OriginAnchors {TOP_LEFT, TOP_CENTER, TOP_RIGHT, LEFT_MIDDLE, CENTER, RIGHT_
 		origin_anchor = anchor
 		_update_debug_origin()
 
+## An offset to apply to the origin. Rarely useful.
+@export var origin_offset := Vector2() :
+	set(offset):
+		origin_offset = offset
+		_update_debug_origin()
+
 enum PivotModes {AT_ORIGIN, PERCENTAGE, PIXELS}
 ## Usually you want to rotate or scale around the portrait origin.
 ## For the moments where that is not the case, set the mode to PERCENTAGE or PIXELS and use [member pivot_value].
@@ -76,10 +82,11 @@ var default_debug_character := load(DialogicUtil.get_module_path('Character').pa
 
 var ignore_resize := false
 
+var debug_draw := false
+
 
 func _ready() -> void:
-
-	_update_debug_origin()  # Apply the changes
+	debug_draw = DialogicUtil.autoload().PortraitContainers.debug_draw
 	match mode:
 		PositionModes.POSITION:
 			add_to_group('dialogic_portrait_con_position')
@@ -153,7 +160,7 @@ func get_local_portrait_transform(portrait_rect:Rect2, character_scale:=1.0) -> 
 func _get_origin_position(rect_size = null) -> Vector2:
 	if rect_size == null:
 		rect_size = size
-	return rect_size * Vector2(origin_anchor%3 / 2.0, floor(origin_anchor/3.0) / 2.0)
+	return rect_size * Vector2(origin_anchor%3 / 2.0, floor(origin_anchor/3.0) / 2.0) + origin_offset
 
 
 func is_container(id:Variant) -> bool:
@@ -162,9 +169,11 @@ func is_container(id:Variant) -> bool:
 #region DEBUG METHODS
 ################################################################################
 ### USE THIS TO DEBUG THE POSITIONS
-#func _draw():
-	#draw_rect(Rect2(Vector2(), size), Color(1, 0.3098039329052, 1), false, 2)
-	#draw_string(get_theme_default_font(),get_theme_default_font().get_string_size(container_ids[0], HORIZONTAL_ALIGNMENT_LEFT, 1, get_theme_default_font_size()) , container_ids[0], HORIZONTAL_ALIGNMENT_CENTER)
+
+func _draw():
+	if debug_draw:
+		draw_rect(Rect2(Vector2(), size), Color(1, 0.3098039329052, 1), false, 2)
+		draw_string(get_theme_default_font(),get_theme_default_font().get_string_size(container_ids[0], HORIZONTAL_ALIGNMENT_LEFT, 1, get_theme_default_font_size())+Vector2(8,0) , container_ids[0], HORIZONTAL_ALIGNMENT_CENTER)
 #
 #func _process(delta:float) -> void:
 	#queue_redraw()
