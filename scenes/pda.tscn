@@ -1,6 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://wtjjntroye4t"]
+[gd_scene format=3 uid="uid://wtjjntroye4t"]
 
-[ext_resource type="Script" path="res://scripts/pda.gd" id="1_qu72f"]
+[ext_resource type="Script" uid="uid://ci3nnq7vj2xf8" path="res://scripts/pda.gd" id="1_qu72f"]
 [ext_resource type="Texture2D" uid="uid://bjsqe1b08qq6r" path="res://portraits/pda.png" id="1_w6781"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sb852"]
@@ -55,27 +55,25 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_od1ao"]
 _data = {
-"RESET": SubResource("Animation_rqtju"),
-"done": SubResource("Animation_bwqnj"),
-"fade": SubResource("Animation_tdica")
+&"RESET": SubResource("Animation_rqtju"),
+&"done": SubResource("Animation_bwqnj"),
+&"fade": SubResource("Animation_tdica")
 }
 
-[node name="Pda" type="Area2D"]
+[node name="Pda" type="Area2D" unique_id=208913517]
 script = ExtResource("1_qu72f")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=433847428]
 modulate = Color(1, 1, 1, 0)
 texture = ExtResource("1_w6781")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=890971099]
 position = Vector2(31, 32)
 shape = SubResource("RectangleShape2D_sb852")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_od1ao")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1673695314]
+libraries/ = SubResource("AnimationLibrary_od1ao")
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

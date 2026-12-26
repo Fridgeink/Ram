@@ -1,13 +1,13 @@
-[gd_scene load_steps=14 format=3 uid="uid://dmlc8yud0jwx4"]
+[gd_scene format=3 uid="uid://dmlc8yud0jwx4"]
 
-[ext_resource type="Shader" path="res://glitch_big.gdshader" id="1_q64rp"]
-[ext_resource type="Script" path="res://textbox_custom_layers/speaker_portrait_textbox_layer.gd" id="1_u6cda"]
-[ext_resource type="Script" path="res://addons/dialogic/Modules/Character/node_portrait_container.gd" id="2_sivjy"]
-[ext_resource type="Script" path="res://scripts/shake_effect.gd" id="3_3aibo"]
-[ext_resource type="Script" path="res://scripts/wave_effect.gd" id="4_j653b"]
-[ext_resource type="Script" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="5_i61bp"]
-[ext_resource type="Script" path="res://addons/dialogic/Modules/Text/node_type_sound.gd" id="6_am1ck"]
-[ext_resource type="Script" path="res://scripts/glitch_effect.gd" id="6_u3v38"]
+[ext_resource type="Shader" uid="uid://dgqlgbclcavwx" path="res://glitch_big.gdshader" id="1_q64rp"]
+[ext_resource type="Script" uid="uid://cb53unrolstx0" path="res://textbox_custom_layers/speaker_portrait_textbox_layer.gd" id="1_u6cda"]
+[ext_resource type="Script" uid="uid://d0ptqnbudhkyj" path="res://addons/dialogic/Modules/Character/node_portrait_container.gd" id="2_sivjy"]
+[ext_resource type="Script" uid="uid://on38rckr4ouo" path="res://scripts/shake_effect.gd" id="3_3aibo"]
+[ext_resource type="Script" uid="uid://26trq138dn6f" path="res://scripts/wave_effect.gd" id="4_j653b"]
+[ext_resource type="Script" uid="uid://drhfq6rmdeuri" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="5_i61bp"]
+[ext_resource type="Script" uid="uid://dpv2dfiv5dhmr" path="res://addons/dialogic/Modules/Text/node_type_sound.gd" id="6_am1ck"]
+[ext_resource type="Script" uid="uid://d3g5l3ric8uh4" path="res://scripts/glitch_effect.gd" id="6_u3v38"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dmg1w"]
 bg_color = Color(0.254902, 0.254902, 0.254902, 1)
@@ -30,7 +30,7 @@ script = ExtResource("4_j653b")
 [sub_resource type="RichTextEffect" id="RichTextEffect_3bheq"]
 script = ExtResource("6_u3v38")
 
-[node name="TextboxWithSpeakerPortrait" type="Control"]
+[node name="TextboxWithSpeakerPortrait" type="Control" unique_id=2043902859]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -41,7 +41,7 @@ mouse_filter = 2
 script = ExtResource("1_u6cda")
 box_panel = "res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/default_stylebox.tres"
 
-[node name="Anchor" type="Control" parent="."]
+[node name="Anchor" type="Control" parent="." unique_id=1771704422]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -52,7 +52,7 @@ grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
 
-[node name="Panel" type="PanelContainer" parent="Anchor"]
+[node name="Panel" type="PanelContainer" parent="Anchor" unique_id=1593477209]
 unique_name_in_owner = true
 self_modulate = Color(0.533333, 0.376471, 0.176471, 1)
 layout_mode = 1
@@ -69,12 +69,12 @@ grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
 
-[node name="HBox" type="HBoxContainer" parent="Anchor/Panel"]
+[node name="HBox" type="HBoxContainer" parent="Anchor/Panel" unique_id=1277150511]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = -16
 
-[node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox"]
+[node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox" unique_id=1290737771]
 unique_name_in_owner = true
 clip_children = 1
 layout_mode = 2
@@ -83,7 +83,7 @@ size_flags_stretch_ratio = 0.3
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_dmg1w")
 
-[node name="PortraitBackgroundColor" type="ColorRect" parent="Anchor/Panel/HBox/PortraitPanel"]
+[node name="PortraitBackgroundColor" type="ColorRect" parent="Anchor/Panel/HBox/PortraitPanel" unique_id=643737669]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
@@ -98,7 +98,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.231373)
 
-[node name="DialogicNode_PortraitContainer" type="Control" parent="Anchor/Panel/HBox/PortraitPanel/PortraitBackgroundColor"]
+[node name="DialogicNode_PortraitContainer" type="Control" parent="Anchor/Panel/HBox/PortraitPanel/PortraitBackgroundColor" unique_id=281292776]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -114,12 +114,12 @@ mode = 1
 container_ids = PackedStringArray("1")
 debug_character_portrait = "speaker"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Anchor/Panel/HBox"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Anchor/Panel/HBox" unique_id=1327204598]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 
-[node name="DialogicNode_DialogText" type="RichTextLabel" parent="Anchor/Panel/HBox/VBoxContainer" node_paths=PackedStringArray("textbox_root")]
+[node name="DialogicNode_DialogText" type="RichTextLabel" parent="Anchor/Panel/HBox/VBoxContainer" unique_id=1198576278 node_paths=PackedStringArray("textbox_root")]
 unique_name_in_owner = true
 material = SubResource("ShaderMaterial_fb7id")
 layout_mode = 2
@@ -133,5 +133,5 @@ visible_characters_behavior = 1
 script = ExtResource("5_i61bp")
 textbox_root = NodePath("../../..")
 
-[node name="DialogicNode_TypeSounds" type="AudioStreamPlayer" parent="Anchor/Panel/HBox/VBoxContainer/DialogicNode_DialogText"]
+[node name="DialogicNode_TypeSounds" type="AudioStreamPlayer" parent="Anchor/Panel/HBox/VBoxContainer/DialogicNode_DialogText" unique_id=1545097114]
 script = ExtResource("6_am1ck")

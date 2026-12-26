@@ -1,6 +1,6 @@
-[gd_scene load_steps=7 format=3 uid="uid://b52wgcirgyme8"]
+[gd_scene format=3 uid="uid://b52wgcirgyme8"]
 
-[ext_resource type="Script" path="res://scripts/splash.gd" id="1_5bq6i"]
+[ext_resource type="Script" uid="uid://csfnpknsiysgh" path="res://scripts/splash.gd" id="1_5bq6i"]
 [ext_resource type="PackedScene" uid="uid://cp2k3iao2ibs1" path="res://scenes/scene_transition.tscn" id="3_41lx0"]
 [ext_resource type="Texture2D" uid="uid://bw40ktwt17tlv" path="res://assets/logo.png" id="4_lgxo2"]
 
@@ -85,11 +85,11 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_w24sy"]
 _data = {
-"RESET": SubResource("Animation_v2ndp"),
-"intro": SubResource("Animation_yg1bv")
+&"RESET": SubResource("Animation_v2ndp"),
+&"intro": SubResource("Animation_yg1bv")
 }
 
-[node name="Splash" type="Control"]
+[node name="Splash" type="Control" unique_id=1066592564]
 custom_minimum_size = Vector2(640, 360)
 layout_mode = 3
 anchors_preset = 0
@@ -98,7 +98,7 @@ offset_bottom = 40.0
 mouse_filter = 2
 script = ExtResource("1_5bq6i")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1083086914]
 z_index = -100
 layout_mode = 1
 anchors_preset = 15
@@ -109,14 +109,12 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_w24sy")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1023997160]
+libraries/ = SubResource("AnimationLibrary_w24sy")
 
-[node name="SceneTransition" parent="." instance=ExtResource("3_41lx0")]
+[node name="SceneTransition" parent="." unique_id=1028199715 instance=ExtResource("3_41lx0")]
 
-[node name="LogoContainer" type="Control" parent="."]
+[node name="LogoContainer" type="Control" parent="." unique_id=973070064]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -127,7 +125,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1e-05, 1e-05)
 
-[node name="Logo" type="Sprite2D" parent="LogoContainer"]
+[node name="Logo" type="Sprite2D" parent="LogoContainer" unique_id=893454711]
 texture = ExtResource("4_lgxo2")
 
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_finished"]

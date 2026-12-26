@@ -1,15 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://ceo0w1oepfwpb"]
+[gd_scene format=3 uid="uid://ceo0w1oepfwpb"]
 
-[ext_resource type="Script" path="res://scripts/in_game_ui.gd" id="1_nqvle"]
+[ext_resource type="Script" uid="uid://q1heq84eigy1" path="res://scripts/in_game_ui.gd" id="1_nqvle"]
 
-[node name="InGameUi" type="CanvasLayer"]
+[node name="InGameUi" type="CanvasLayer" unique_id=395845494]
 layer = 90
 script = ExtResource("1_nqvle")
 total_time = 180.0
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=976911311]
 
-[node name="TimerVisuals" type="HBoxContainer" parent="."]
+[node name="TimerVisuals" type="HBoxContainer" parent="." unique_id=2007773437]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -20,12 +20,12 @@ offset_bottom = 60.0
 grow_horizontal = 0
 mouse_filter = 2
 
-[node name="TimeLeft" type="Label" parent="TimerVisuals"]
+[node name="TimeLeft" type="Label" parent="TimerVisuals" unique_id=924088201]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Time Left: "
 
-[node name="TimerLabel" type="Label" parent="TimerVisuals"]
+[node name="TimerLabel" type="Label" parent="TimerVisuals" unique_id=102816025]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "0:00"

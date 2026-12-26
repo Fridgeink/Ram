@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://c6q3dagttfjlu"]
+[gd_scene format=3 uid="uid://c6q3dagttfjlu"]
 
-[ext_resource type="Script" path="res://addons/custom-html-loader/Editor/loader_editor.gd" id="1_6gcsx"]
+[ext_resource type="Script" uid="uid://bl1ul5msc4t3w" path="res://addons/custom-html-loader/Editor/loader_editor.gd" id="1_6gcsx"]
 
-[node name="LoaderEditor" type="MarginContainer"]
+[node name="LoaderEditor" type="MarginContainer" unique_id=1959415811]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -14,133 +14,130 @@ theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 script = ExtResource("1_6gcsx")
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=682367630]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1076778656]
 layout_mode = 2
 theme_override_constants/margin_left = 5
 theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=657009205]
 layout_mode = 2
 
-[node name="HBoxContainer7" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer7" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1258745068]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer7"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=1871381942]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Use background color from project settings"
 
-[node name="IsBackFromPS" type="CheckBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer7"]
-layout_mode = 2
-button_pressed = true
-
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
-visible = false
+[node name="IsBackFromPS" type="CheckBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=79448396]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2053975581]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=295694285]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Background color"
 
-[node name="back_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="back_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=2038493895]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-color = Color(0.0235294, 0.145098, 0.266667, 1)
 
-[node name="HBoxContainer3" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer3" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=665118293]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1461799306]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Loader type"
 
-[node name="loader_type" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3"]
+[node name="loader_type" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1555058689]
 layout_mode = 2
-selected = 0
+selected = 1
 item_count = 2
 popup/item_0/text = "bar"
+popup/item_0/id = 0
 popup/item_1/text = "circle"
 popup/item_1/id = 1
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=554160510]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1091311032]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Loader color"
 
-[node name="loader_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="loader_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1615288610]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-color = Color(0.117647, 0.756863, 0.54902, 1)
+color = Color(1, 0.8862745, 0.64705884, 1)
 
-[node name="HBoxContainer4" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer4" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=844598510]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=870552238]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Loader background color"
 
-[node name="loader_back_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4"]
+[node name="loader_back_color" type="ColorPickerButton" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=530225058]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-color = Color(0.0666667, 0.282353, 0.188235, 1)
 
-[node name="HBoxContainer5" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer5" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1229132326]
+visible = false
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1293041303]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Border radius"
 
-[node name="border_radius" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5"]
+[node name="border_radius" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=832399166]
 layout_mode = 2
 max_value = 50.0
-value = 8.0
 
-[node name="Label2" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5"]
+[node name="Label2" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=516918940]
 layout_mode = 2
 text = "px"
 
-[node name="HBoxContainer6" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer6" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1040057672]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=528465825]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Loader width"
 
-[node name="loader_width" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6"]
+[node name="loader_width" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=1531377567]
 layout_mode = 2
 max_value = 50.0
-value = 14.0
+value = 10.0
 
-[node name="Label2" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6"]
+[node name="Label2" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=2145109027]
 layout_mode = 2
 text = "px"
 
-[node name="HBoxContainer8" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer8" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1548791247]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer8"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer8" unique_id=1257087952]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 text = "Add box-shadow"
 
-[node name="IsBoxShadow" type="CheckBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer8"]
+[node name="IsBoxShadow" type="CheckBox" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer8" unique_id=216757618]
 layout_mode = 2
 
-[node name="Button" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Button" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1826218210]
 layout_mode = 2
 text = "Apply"
 

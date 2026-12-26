@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://jjny54anrrex"]
+[gd_scene format=3 uid="uid://jjny54anrrex"]
 
-[ext_resource type="Script" path="res://scripts/touch.gd" id="1_mknes"]
+[ext_resource type="Script" uid="uid://c35gjpgt1rtu2" path="res://scripts/touch.gd" id="1_mknes"]
 
-[node name="Touch" type="Node"]
+[node name="Touch" type="Node" unique_id=1314672997]
 script = ExtResource("1_mknes")

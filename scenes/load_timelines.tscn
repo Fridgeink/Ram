@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://djrhdwbf4dqr7"]
+[gd_scene format=3 uid="uid://djrhdwbf4dqr7"]
 
-[ext_resource type="Script" path="res://scripts/loading.gd" id="1_7kcnx"]
+[ext_resource type="Script" uid="uid://d0xwf17i77s7x" path="res://scripts/loading.gd" id="1_7kcnx"]
 
-[node name="LoadTimelines" type="CanvasLayer"]
+[node name="LoadTimelines" type="CanvasLayer" unique_id=1425284255]
 script = ExtResource("1_7kcnx")

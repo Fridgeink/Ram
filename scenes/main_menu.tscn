@@ -1,8 +1,8 @@
-[gd_scene load_steps=12 format=3 uid="uid://c0raxtx6nh1ym"]
+[gd_scene format=3 uid="uid://c0raxtx6nh1ym"]
 
 [ext_resource type="Theme" uid="uid://do2kqsarnicxh" path="res://default_theme.tres" id="1_i772a"]
 [ext_resource type="PackedScene" uid="uid://cp2k3iao2ibs1" path="res://scenes/scene_transition.tscn" id="1_yrw50"]
-[ext_resource type="Script" path="res://scripts/main_menu.gd" id="2_evsdy"]
+[ext_resource type="Script" uid="uid://bvf63dsi8njk0" path="res://scripts/main_menu.gd" id="2_evsdy"]
 [ext_resource type="PackedScene" uid="uid://dc7rh2flnisen" path="res://scenes/log_button.tscn" id="5_3iwhp"]
 [ext_resource type="PackedScene" uid="uid://dt0wif4kiqki0" path="res://scenes/interactable_area.tscn" id="5_80bks"]
 [ext_resource type="PackedScene" uid="uid://lgqo0un0dm0" path="res://scenes/pause_menu.tscn" id="6_0vhe2"]
@@ -41,14 +41,14 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_tvnq2"]
 _data = {
-"RESET": SubResource("Animation_oqvve"),
-"pda_fade": SubResource("Animation_jy47p")
+&"RESET": SubResource("Animation_oqvve"),
+&"pda_fade": SubResource("Animation_jy47p")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lnacl"]
 size = Vector2(64, 64)
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=1583542695]
 custom_minimum_size = Vector2(640, 360)
 layout_mode = 3
 anchors_preset = 15
@@ -60,7 +60,7 @@ mouse_filter = 2
 theme = ExtResource("1_i772a")
 script = ExtResource("2_evsdy")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2121143512]
 custom_minimum_size = Vector2(640, 360)
 layout_mode = 0
 offset_right = 40.0
@@ -68,49 +68,47 @@ offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.0196078, 0.121569, 0.223529, 1)
 
-[node name="Buttons" type="Control" parent="."]
+[node name="Buttons" type="Control" parent="." unique_id=1474736539]
 custom_minimum_size = Vector2(640, 360)
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 mouse_filter = 2
 
-[node name="PauseMenu" parent="." instance=ExtResource("6_0vhe2")]
+[node name="PauseMenu" parent="." unique_id=1936342211 instance=ExtResource("6_0vhe2")]
 
-[node name="SceneTransition" parent="." instance=ExtResource("1_yrw50")]
+[node name="SceneTransition" parent="." unique_id=149677515 instance=ExtResource("1_yrw50")]
 
-[node name="Logs" type="Control" parent="."]
+[node name="Logs" type="Control" parent="." unique_id=1956568328]
 anchors_preset = 0
 mouse_filter = 2
 
-[node name="Log_1" parent="Logs" instance=ExtResource("5_3iwhp")]
+[node name="Log_1" parent="Logs" unique_id=729212687 instance=ExtResource("5_3iwhp")]
 position = Vector2(24, 160)
 
-[node name="Log_2" parent="Logs" instance=ExtResource("5_3iwhp")]
+[node name="Log_2" parent="Logs" unique_id=946311065 instance=ExtResource("5_3iwhp")]
 position = Vector2(454, 45)
 
-[node name="Log_3" parent="Logs" instance=ExtResource("5_3iwhp")]
+[node name="Log_3" parent="Logs" unique_id=625066001 instance=ExtResource("5_3iwhp")]
 position = Vector2(552, 237)
 
-[node name="Log_4" parent="Logs" instance=ExtResource("5_3iwhp")]
+[node name="Log_4" parent="Logs" unique_id=603922682 instance=ExtResource("5_3iwhp")]
 position = Vector2(211, 54)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_tvnq2")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1894654163]
+libraries/ = SubResource("AnimationLibrary_tvnq2")
 
-[node name="Pda" type="Sprite2D" parent="."]
+[node name="Pda" type="Sprite2D" parent="." unique_id=2067589451]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(147, 278)
 texture = ExtResource("7_2fki2")
 centered = false
 
-[node name="Pda" parent="Pda" instance=ExtResource("5_80bks")]
+[node name="Pda" parent="Pda" unique_id=1856792203 instance=ExtResource("5_80bks")]
 enabled = false
 type = "scene"
 next_scene = "computer"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pda/Pda"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pda/Pda" unique_id=1356001208]
 position = Vector2(32, 32)
 shape = SubResource("RectangleShape2D_lnacl")

@@ -1,6 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://b8cugreo55wxs"]
+[gd_scene format=3 uid="uid://b8cugreo55wxs"]
 
-[ext_resource type="Script" path="res://scripts/audio_controller.gd" id="1_dbap7"]
+[ext_resource type="Script" uid="uid://0obspf11kemo" path="res://scripts/audio_controller.gd" id="1_dbap7"]
 [ext_resource type="AudioStream" uid="uid://gx0fxrsok2bt" path="res://assets/music/title/MEMORY.mp3" id="2_icbjt"]
 [ext_resource type="AudioStream" uid="uid://c2umbpktn3g04" path="res://assets/music/memory/SYSTEM INITIALIZE.mp3" id="3_vswgj"]
 [ext_resource type="AudioStream" uid="uid://cxlc28nntj5yu" path="res://assets/music/memory/THICK SMOG.mp3" id="4_33h1c"]
@@ -9,50 +9,50 @@
 [ext_resource type="AudioStream" uid="uid://dse8cja8wthfu" path="res://assets/music/computer/OMI.mp3" id="8_5vk3n"]
 [ext_resource type="AudioStream" uid="uid://op32so6vrv47" path="res://assets/music/memory/DEEP.mp3" id="8_6w42h"]
 
-[node name="AudioController" type="Node"]
+[node name="AudioController" type="Node" unique_id=193799185]
 script = ExtResource("1_dbap7")
 
-[node name="Title" type="Node" parent="."]
+[node name="Title" type="Node" parent="." unique_id=814697775]
 
-[node name="MEMORY" type="AudioStreamPlayer" parent="Title"]
+[node name="MEMORY" type="AudioStreamPlayer" parent="Title" unique_id=313537544]
 stream = ExtResource("2_icbjt")
 volume_db = -20.0
 bus = &"Music"
 
-[node name="Memory" type="Node" parent="."]
+[node name="Memory" type="Node" parent="." unique_id=1416719310]
 
-[node name="SYSTEM INITIALIZE" type="AudioStreamPlayer" parent="Memory"]
+[node name="SYSTEM INITIALIZE" type="AudioStreamPlayer" parent="Memory" unique_id=188056942]
 stream = ExtResource("3_vswgj")
 volume_db = -18.0
 bus = &"Music"
 
-[node name="THICK SMOG" type="AudioStreamPlayer" parent="Memory"]
+[node name="THICK SMOG" type="AudioStreamPlayer" parent="Memory" unique_id=428042951]
 stream = ExtResource("4_33h1c")
 volume_db = -18.0
 bus = &"Music"
 
-[node name="VOYAGE" type="AudioStreamPlayer" parent="Memory"]
+[node name="VOYAGE" type="AudioStreamPlayer" parent="Memory" unique_id=1083662886]
 stream = ExtResource("5_oh4vw")
 volume_db = -18.0
 bus = &"Music"
 
-[node name="COSMIC WAVE" type="AudioStreamPlayer" parent="Memory"]
+[node name="COSMIC WAVE" type="AudioStreamPlayer" parent="Memory" unique_id=1046941938]
 stream = ExtResource("6_cp2tt")
 volume_db = -18.0
 bus = &"Music"
 
-[node name="DEEP" type="AudioStreamPlayer" parent="Memory"]
+[node name="DEEP" type="AudioStreamPlayer" parent="Memory" unique_id=1329313172]
 stream = ExtResource("8_6w42h")
 volume_db = -18.0
 bus = &"Music"
 
-[node name="Reset" type="Node" parent="."]
+[node name="Reset" type="Node" parent="." unique_id=54456658]
 
-[node name="Reset" type="AudioStreamPlayer" parent="Reset"]
+[node name="Reset" type="AudioStreamPlayer" parent="Reset" unique_id=416109154]
 
-[node name="Computer" type="Node" parent="."]
+[node name="Computer" type="Node" parent="." unique_id=1714896303]
 
-[node name="OMI" type="AudioStreamPlayer" parent="Computer"]
+[node name="OMI" type="AudioStreamPlayer" parent="Computer" unique_id=1100535694]
 stream = ExtResource("8_5vk3n")
 volume_db = -15.0
 bus = &"Music"

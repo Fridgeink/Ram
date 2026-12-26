@@ -1,6 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://dc7rh2flnisen"]
+[gd_scene format=3 uid="uid://dc7rh2flnisen"]
 
-[ext_resource type="Script" path="res://scripts/log_button.gd" id="1_hlk30"]
+[ext_resource type="Script" uid="uid://cy83jm3hmfua" path="res://scripts/log_button.gd" id="1_hlk30"]
 [ext_resource type="Texture2D" uid="uid://g84lxawi8l6j" path="res://portraits/memchip.png" id="2_jf17h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ide6c"]
@@ -55,27 +55,25 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_od1ao"]
 _data = {
-"RESET": SubResource("Animation_rqtju"),
-"done": SubResource("Animation_bwqnj"),
-"fade": SubResource("Animation_tdica")
+&"RESET": SubResource("Animation_rqtju"),
+&"done": SubResource("Animation_bwqnj"),
+&"fade": SubResource("Animation_tdica")
 }
 
-[node name="LogButton" type="Area2D"]
+[node name="LogButton" type="Area2D" unique_id=367557868]
 script = ExtResource("1_hlk30")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1152909047]
 modulate = Color(1, 1, 1, 0)
 texture = ExtResource("2_jf17h")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=12732957]
 position = Vector2(33.5, 33.5)
 shape = SubResource("RectangleShape2D_ide6c")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_od1ao")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1018449903]
+libraries/ = SubResource("AnimationLibrary_od1ao")
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

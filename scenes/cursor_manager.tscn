@@ -1,22 +1,22 @@
-[gd_scene load_steps=5 format=3 uid="uid://crjy0akktybq7"]
+[gd_scene format=3 uid="uid://crjy0akktybq7"]
 
-[ext_resource type="Script" path="res://scripts/cursor_manager.gd" id="1_lklea"]
+[ext_resource type="Script" uid="uid://1ldm0s5i56yc" path="res://scripts/cursor_manager.gd" id="1_lklea"]
 [ext_resource type="Texture2D" uid="uid://bb6uk8t0iuwxk" path="res://assets/sprites/cursor.png" id="2_q3rk3"]
-[ext_resource type="Script" path="res://scripts/cursor.gd" id="3_25waa"]
+[ext_resource type="Script" uid="uid://m33dggxavtrv" path="res://scripts/cursor.gd" id="3_25waa"]
 [ext_resource type="Texture2D" uid="uid://ci82rvc6qsy6i" path="res://assets/sprites/cursor_hover.png" id="4_l0civ"]
 
-[node name="CursorManager" type="CanvasLayer" groups=["Cursor"]]
+[node name="CursorManager" type="CanvasLayer" unique_id=241452382 groups=["Cursor"]]
 process_mode = 3
 layer = 100
 script = ExtResource("1_lklea")
 
-[node name="Cursor" type="Sprite2D" parent="." groups=["Cursor"]]
+[node name="Cursor" type="Sprite2D" parent="." unique_id=352985689 groups=["Cursor"]]
 scale = Vector2(3, 3)
 texture = ExtResource("2_q3rk3")
 centered = false
 script = ExtResource("3_25waa")
 
-[node name="CursorHover" type="Sprite2D" parent="." groups=["Cursor"]]
+[node name="CursorHover" type="Sprite2D" parent="." unique_id=1260702626 groups=["Cursor"]]
 scale = Vector2(3, 3)
 texture = ExtResource("4_l0civ")
 centered = false

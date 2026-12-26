@@ -8,6 +8,7 @@ var rng = RandomNumberGenerator.new()
 @onready var card_grid: Control = $CardGrid
 
 var card: PackedScene = preload("res://scenes/card.tscn")
+# Yo it's been a bit and I'm so sorry that this is how I handled this T_T
 var textures: Array = [
 	preload("res://assets/sprites/card_0_cas.png"),
 	preload("res://assets/sprites/card_0_cd.png"),

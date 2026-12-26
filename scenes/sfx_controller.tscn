@@ -1,6 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://bxoidr2rb0nfv"]
+[gd_scene format=3 uid="uid://bxoidr2rb0nfv"]
 
-[ext_resource type="Script" path="res://scripts/sfx_controller.gd" id="1_dgebq"]
+[ext_resource type="Script" uid="uid://ct3htgksx3aft" path="res://scripts/sfx_controller.gd" id="1_dgebq"]
 [ext_resource type="AudioStream" uid="uid://8qgds5xxaih3" path="res://assets/sound/snd_bump.wav" id="2_8day8"]
 [ext_resource type="AudioStream" uid="uid://beaadq2jvjvra" path="res://assets/sound/snd_.mp3" id="3_be4ie"]
 [ext_resource type="AudioStream" uid="uid://cfuucvononyn0" path="res://assets/sound/snd_click.wav" id="4_imwba"]
@@ -8,34 +8,34 @@
 [ext_resource type="AudioStream" uid="uid://dl8vsof4canpb" path="res://assets/sound/snd_clang.mp3" id="6_15bt7"]
 [ext_resource type="AudioStream" uid="uid://bn0wmnrn5qitk" path="res://assets/sound/snd_reveal.wav" id="7_losfg"]
 
-[node name="SfxController" type="Node"]
+[node name="SfxController" type="Node" unique_id=1690363181]
 script = ExtResource("1_dgebq")
 
-[node name="Hum" type="AudioStreamPlayer" parent="."]
+[node name="Hum" type="AudioStreamPlayer" parent="." unique_id=854460725]
 stream = ExtResource("3_be4ie")
 volume_db = -10.0
 bus = &"Sfx"
 
-[node name="Bump" type="AudioStreamPlayer" parent="."]
+[node name="Bump" type="AudioStreamPlayer" parent="." unique_id=1586834180]
 stream = ExtResource("2_8day8")
 volume_db = -20.0
 bus = &"Sfx"
 
-[node name="Click" type="AudioStreamPlayer" parent="."]
+[node name="Click" type="AudioStreamPlayer" parent="." unique_id=1431614611]
 stream = ExtResource("4_imwba")
 volume_db = -8.0
 bus = &"Sfx"
 
-[node name="Applause" type="AudioStreamPlayer" parent="."]
+[node name="Applause" type="AudioStreamPlayer" parent="." unique_id=1092958828]
 stream = ExtResource("5_c48gy")
 volume_db = -28.0
 bus = &"Sfx"
 
-[node name="Clang" type="AudioStreamPlayer" parent="."]
+[node name="Clang" type="AudioStreamPlayer" parent="." unique_id=1029986449]
 stream = ExtResource("6_15bt7")
 volume_db = -15.0
 bus = &"Sfx"
 
-[node name="Reveal" type="AudioStreamPlayer" parent="."]
+[node name="Reveal" type="AudioStreamPlayer" parent="." unique_id=1684125189]
 stream = ExtResource("7_losfg")
 volume_db = -20.0

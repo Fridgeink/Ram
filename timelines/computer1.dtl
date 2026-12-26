@@ -18,7 +18,7 @@ if {password} == "47200726":
 	* Category\: Document.
 	pda (PDA): * Whatever you choose to do...
 	do AudioController.toggle_pause()
-	pda: * [shake]D o n ' t  p r e s s  \
+	pda (PDA): * [shake]D o n ' t  p r e s s  \
 	* T h e  b u t t o n.[/shake]
 	ram (Worry): ???
 else:

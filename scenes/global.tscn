@@ -1,7 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://bkgp6og72qt0l"]
+[gd_scene format=3 uid="uid://bkgp6og72qt0l"]
 
-[ext_resource type="Script" path="res://scripts/global.gd" id="1_veos7"]
+[ext_resource type="Script" uid="uid://8ne4ll54axly" path="res://scripts/global.gd" id="1_veos7"]
 
-[node name="Global" type="Node"]
+[node name="Global" type="Node" unique_id=1891777799]
 process_mode = 3
 script = ExtResource("1_veos7")

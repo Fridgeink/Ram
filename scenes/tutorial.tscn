@@ -1,6 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://bex7vtmxyx5bh"]
+[gd_scene format=3 uid="uid://bex7vtmxyx5bh"]
 
-[ext_resource type="Script" path="res://scripts/tutorial.gd" id="1_52ewv"]
+[ext_resource type="Script" uid="uid://b44tgidqxh17p" path="res://scripts/tutorial.gd" id="1_52ewv"]
 [ext_resource type="Texture2D" uid="uid://g84lxawi8l6j" path="res://portraits/memchip.png" id="2_vhk1t"]
 [ext_resource type="PackedScene" uid="uid://dt0wif4kiqki0" path="res://scenes/interactable_area.tscn" id="2_wlf3t"]
 [ext_resource type="PackedScene" uid="uid://cp2k3iao2ibs1" path="res://scenes/scene_transition.tscn" id="3_enhk6"]
@@ -57,12 +57,12 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_7syow"]
 _data = {
-"RESET": SubResource("Animation_4ruoq"),
-"done": SubResource("Animation_js2bl"),
-"fade": SubResource("Animation_f6txd")
+&"RESET": SubResource("Animation_4ruoq"),
+&"done": SubResource("Animation_js2bl"),
+&"fade": SubResource("Animation_f6txd")
 }
 
-[node name="Tutorial" type="Control"]
+[node name="Tutorial" type="Control" unique_id=18287603]
 custom_minimum_size = Vector2(640, 360)
 layout_mode = 3
 anchors_preset = 0
@@ -71,7 +71,7 @@ offset_bottom = 360.0
 mouse_filter = 2
 script = ExtResource("1_52ewv")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2034427334]
 custom_minimum_size = Vector2(640, 360)
 layout_mode = 0
 offset_right = 640.0
@@ -79,29 +79,27 @@ offset_bottom = 360.0
 mouse_filter = 2
 color = Color(0.0196078, 0.121569, 0.223529, 1)
 
-[node name="Chip" type="Sprite2D" parent="."]
+[node name="Chip" type="Sprite2D" parent="." unique_id=54969546]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(470, 112)
 texture = ExtResource("2_vhk1t")
 centered = false
 
-[node name="Chip" parent="Chip" instance=ExtResource("2_wlf3t")]
+[node name="Chip" parent="Chip" unique_id=1068104414 instance=ExtResource("2_wlf3t")]
 enabled = false
 type = "scene"
 next_scene = "main_menu"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chip/Chip"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chip/Chip" unique_id=1068361141]
 position = Vector2(34, 33.5)
 shape = SubResource("RectangleShape2D_yvkep")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_7syow")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=169988048]
+libraries/ = SubResource("AnimationLibrary_7syow")
 
-[node name="SceneTransition" parent="." instance=ExtResource("3_enhk6")]
+[node name="SceneTransition" parent="." unique_id=2064617265 instance=ExtResource("3_enhk6")]
 
-[node name="Tip" type="Label" parent="."]
+[node name="Tip" type="Label" parent="." unique_id=84702735]
 visible = false
 layout_mode = 0
 offset_left = 12.0

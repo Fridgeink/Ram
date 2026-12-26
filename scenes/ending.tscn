@@ -1,6 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://0qkt7ktf0i46"]
+[gd_scene format=3 uid="uid://0qkt7ktf0i46"]
 
-[ext_resource type="Script" path="res://scripts/ending.gd" id="1_wfvc6"]
+[ext_resource type="Script" uid="uid://432bdulh20se" path="res://scripts/ending.gd" id="1_wfvc6"]
 [ext_resource type="PackedScene" uid="uid://cp2k3iao2ibs1" path="res://scenes/scene_transition.tscn" id="2_c1rtu"]
 [ext_resource type="Texture2D" uid="uid://dbunyl5u8i8io" path="res://assets/sprites/cutscene/stars.png" id="2_mop52"]
 [ext_resource type="Texture2D" uid="uid://bvewpkgbyyfro" path="res://assets/sprites/cutscene/ending1.png" id="2_wyqni"]
@@ -136,11 +136,11 @@ tracks/4/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_yf45t"]
 _data = {
-"RESET": SubResource("Animation_ab2j2"),
-"bang": SubResource("Animation_gpjqh")
+&"RESET": SubResource("Animation_ab2j2"),
+&"bang": SubResource("Animation_gpjqh")
 }
 
-[node name="Ending" type="Control"]
+[node name="Ending" type="Control" unique_id=479409404]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -150,7 +150,7 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_wfvc6")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1295232499]
 z_index = -100
 layout_mode = 1
 anchors_preset = 15
@@ -161,35 +161,35 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.0196078, 0.121569, 0.223529, 1)
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1089712113]
 z_index = -10
 repeat_size = Vector2(640, 360)
 autoscroll = Vector2(10, 10)
 
-[node name="Stars" type="Sprite2D" parent="Parallax2D"]
+[node name="Stars" type="Sprite2D" parent="Parallax2D" unique_id=1072971931]
 texture = ExtResource("2_mop52")
 centered = false
 
-[node name="Ending1" type="Sprite2D" parent="."]
+[node name="Ending1" type="Sprite2D" parent="." unique_id=455343350]
 z_index = -5
 texture = ExtResource("2_wyqni")
 centered = false
 
-[node name="Ending2" type="Sprite2D" parent="."]
+[node name="Ending2" type="Sprite2D" parent="." unique_id=1395021379]
 visible = false
 z_index = -5
 texture = ExtResource("4_j1h5r")
 centered = false
 
-[node name="SceneTransition" parent="." instance=ExtResource("2_c1rtu")]
+[node name="SceneTransition" parent="." unique_id=73861005 instance=ExtResource("2_c1rtu")]
 
-[node name="Bang" type="Sprite2D" parent="."]
+[node name="Bang" type="Sprite2D" parent="." unique_id=1061573343]
 modulate = Color(1, 1, 1, 0)
 z_index = -1
 texture = ExtResource("6_whwak")
 centered = false
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=451448285]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -202,7 +202,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 32
 text = "You didn't press the button."
 
-[node name="Watermark" type="Label" parent="."]
+[node name="Watermark" type="Label" parent="." unique_id=1498453009]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -214,14 +214,12 @@ offset_bottom = 30.0
 grow_horizontal = 0
 text = "A game by shingonet"
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1955235190]
 wait_time = 6.0
 one_shot = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_yf45t")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1460343691]
+libraries/ = SubResource("AnimationLibrary_yf45t")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_finished"]
